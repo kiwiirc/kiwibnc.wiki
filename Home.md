@@ -1,0 +1,1 @@
+Welcome to the wiki! See the sidebar for interesting pages.
